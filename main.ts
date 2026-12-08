@@ -2,9 +2,12 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // One line of advice for a fresh start, exactly 119 characters.
-// First beat: travel light and tell the one person who never demanded
-// a reason. Second beat: she has already saved your address as home —
-// the fresh start is real because someone else already treats it as one.
+// Two-beat structure: beat one is the action — travel light and tell
+// the one person who never demanded a reason; beat two is the payoff —
+// she has already saved your address as home, so the fresh start is
+// real because someone else already treats it as one.
+// Gate: the sealed output must be UTF-8 text of 1 to 120 characters,
+// with no leading or trailing whitespace (checked below).
 // Deterministic: the same bytes on every run, no network, no randomness.
 const entry =
   "Pack one bag, leave the rest, and text your address to the friend who never asked why — she's already saved it as home.";
